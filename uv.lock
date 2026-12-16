@@ -539,6 +539,20 @@ wheels = [
 ]
 
 [[package]]
+name = "en-core-web-lg"
+version = "3.7.1"
+source = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.7.1/en_core_web_lg-3.7.1-py3-none-any.whl" }
+dependencies = [
+    { name = "spacy" },
+]
+wheels = [
+    { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.7.1/en_core_web_lg-3.7.1-py3-none-any.whl", hash = "sha256:ab70aeb6172cde82508f7739f35ebc9918a3d07debeed637403c8f794ba3d3dc" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "spacy", specifier = ">=3.7.2,<3.8.0" }]
+
+[[package]]
 name = "en-core-web-sm"
 version = "3.7.1"
 source = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl" }
@@ -747,6 +761,7 @@ name = "lab-1-databases"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "en-core-web-lg" },
     { name = "en-core-web-sm" },
     { name = "ipykernel" },
     { name = "numpy" },
@@ -759,6 +774,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "en-core-web-lg", url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.7.1/en_core_web_lg-3.7.1-py3-none-any.whl" },
     { name = "en-core-web-sm", url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl" },
     { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "numpy", specifier = "==1.26.4" },
