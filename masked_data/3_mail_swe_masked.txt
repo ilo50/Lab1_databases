@@ -53,3 +53,39 @@ Erik Johansson, som arbetar på <ORGANIZATION> i <LOCATION>, rekommenderade er t
 
 Med vänlig hälsning,
 Anna Lindqvist
+######################################## 
+
+#    KB/bert-base-swedish-cased-ner    # 
+
+########################################
+Kundärende #48213
+
+Hej! Mitt namn är [PER] [PER] och jag bor på [LOC] [LOC], [LOC] [LOC] [LOC].
+Jag kontaktar er angående min faktura. Mitt personnummer är 850312-1234 och
+mitt telefonnummer är [MSR]-123 [MSR] 67. Ni kan också nå mig via e-post på
+anna.[PER][PER]@gmail.com.
+
+Betalningen drogs från mitt kort 4111 1111 1111 1111 (giltigt t.o.m. 09/27)
+[TME] [TME] [TME], men jag har inte fått någon bekräftelse. Min kollega
+[PER] [PER], som arbetar på [OBJ] i [LOC], rekommenderade er tjänst.
+
+Med vänlig hälsning,
+[PER] [PER]
+######################################## 
+
+#    en_core_web_sm on SWE mail        # 
+
+########################################
+Kundärende #48213
+
+Hej! <PERSON> är <PERSON> och jag bor på <ORGANIZATION>, 411 38 <PERSON>.
+Jag kontaktar er angående min faktura. <PERSON> är <DATE_TIME> och
+mitt telefonnummer är 070-123 45 67. Ni kan också nå mig via e-post på
+<EMAIL_ADDRESS>.
+
+<PERSON> drogs från mitt kort <CREDIT_CARD> (giltigt t.o.m. <DATE_TIME>)
+den <DATE_TIME>, men jag har inte fått någon bekräftelse. Min <PERSON>
+<PERSON>, som arbetar på <ORGANIZATION> i <LOCATION>, rekommenderade er tjänst.
+
+Med vänlig hälsning,
+<PERSON>

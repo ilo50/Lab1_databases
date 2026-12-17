@@ -1,0 +1,39 @@
+
+######################################## 
+
+#           en_core_web_sm             # 
+
+########################################
+<PERSON>
+
+Patient: <PERSON>
+DOB: <DATE_TIME>
+<ORGANIZATION>: <PHONE_NUMBER>
+<ORGANIZATION>: <US_BANK_NUMBER>
+Phone: <UK_NHS>
+Address: 55 Beacon Street, <LOCATION>, MA 02108
+
+Visit date: <DATE_TIME>
+Dr. <PERSON> examined Mr. <PERSON> for persistent chest pain.
+History of hypertension, prescribed Lisinopril 10mg.
+Insurance: <ORGANIZATION> policy #BC-<US_DRIVER_LICENSE>.
+Follow-up scheduled with Dr. <PERSON> at <ORGANIZATION>.
+######################################## 
+
+#            bert-base-NER             # 
+
+########################################
+PATIENT NOTE - CONFIDENTIAL
+
+Patient: <PERSON>
+DOB: <DATE_TIME>
+SSN: <PHONE_NUMBER>
+MRN: <US_BANK_NUMBER>
+Phone: <UK_NHS>
+Address: 55 <LOCATION>, <LOCATION>, <LOCATION> 02108
+
+Visit date: January 9, 2026
+Dr. <PERSON> examined Mr. <PERSON> for persistent chest pain.
+History of hypertension, prescribed Lisinopril 10mg.
+Insurance: <ORGANIZATION> policy #BC-<US_DRIVER_LICENSE>.
+Follow-up scheduled with Dr. <PERSON> at <LOCATION>.
