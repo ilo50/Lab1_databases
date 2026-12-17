@@ -1,0 +1,65 @@
+
+######################################## 
+
+#     DEFAULT SETUP en_core_web_sm     # 
+
+########################################
+Hi team,
+
+My name is <PERSON> and I placed an order on <DATE_TIME> that never arrived.
+You can reach me at <EMAIL_ADDRESS> or on my mobile, <PHONE_NUMBER>.
+The shipping address is 742 <ORGANIZATION>, <LOCATION>, <ORGANIZATION>.
+
+I paid with my <ORGANIZATION> ending in <DATE_TIME> (full number <CREDIT_CARD>, exp <DATE_TIME>).
+Please issue a refund or resend the package.
+
+Thanks,
+<PERSON>
+######################################## 
+
+#            en_core_web_lg            # 
+
+########################################
+Hi team,
+
+My name is <PERSON> and I placed an order on <DATE_TIME> that never arrived.
+You can reach me at <EMAIL_ADDRESS> or on my mobile, <PHONE_NUMBER>.
+The shipping address is 742 <LOCATION>, <LOCATION>, IL 62704.
+
+I paid with my <ORGANIZATION> ending in 4242 (full number <CREDIT_CARD>, exp <DATE_TIME>).
+Please issue a refund or resend the package.
+
+Thanks,
+<PERSON>
+######################################## 
+
+#            bert-base-NER             # 
+
+########################################
+Hi team,
+
+My name is <PERSON> and I placed an order on March 14th that never arrived.
+You can reach me at <EMAIL_ADDRESS> or on my mobile, <PHONE_NUMBER>.
+The shipping address is 742 <LOCATION>, <LOCATION>, <LOCATION> 62704.
+
+I paid with my Visa ending in 4242 (full number <CREDIT_CARD>, exp <DATE_TIME>).
+Please issue a refund or resend the package.
+
+Thanks,
+<PERSON>
+######################################## 
+
+#     bert-base-NER + custom regex     # 
+
+########################################
+Hi team,
+
+My name is <PERSON> and I placed an order on March 14th that never arrived.
+You can reach me at <EMAIL_ADDRESS> or on my mobile, <PHONE_NUMBER>.
+The shipping address is 742 <LOCATION>, <LOCATION>, <LOCATION> <CUSTOM_POST_CODE_CENSOR>.
+
+I paid with my Visa ending in 4242 (full number <CREDIT_CARD>, exp <DATE_TIME>).
+Please issue a refund or resend the package.
+
+Thanks,
+<PERSON>
